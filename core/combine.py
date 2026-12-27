@@ -30,7 +30,8 @@ class Skin:
     place: np.ndarray       # (t,3,3) on the rig
     seam: np.ndarray        # (t,3)
     source: np.ndarray      # (t,)
-    half: float | None = None       # half the longest side of the model that goes in the game, if this is that one
+    shown: np.ndarray       # (t,3,3) as the export has it, which on the rig is the same place
+    half: float             # half the longest side of the export's model
 
 
 @dataclass
@@ -155,11 +156,18 @@ def combine(export, about, skin, out):
     result[order] = back
     notes = _room(labels, laid, original, source) + [""] + _patterns(labels, patterns, levels, has_pattern) + _left_out(labels, folders, patterns if has_pattern else [None] * len(patterns))
     notes += [""] + _layers(labels, bodies, share, weight, choice) + [""]
-    if skin.half is None:
-        return Combined(result, name, notes + ["Layer files for the game come with the combined rig version, because that is the one that goes in the game."])
-    donors = [Source(label, f, p, b, s["radius"] * s["size"], k) for label, f, p, b, s, k in zip(labels, folders, prefix, bodies, sources, laid.scales)]
+    donors = [Source(label, f, p, b, s["radius"] * s["size"] * k, scale)
+              for label, f, p, b, s, k, scale in zip(labels, folders, prefix, bodies, sources, _larger(skin, len(sources)), laid.scales)]
     made = {re.sub(r"_(\[\d+\]_)?[RGBA]+$", "", f.stem[len(name) + 1:]) for f in out.glob(f"{name}.*.png")}
     return Combined(result, name, notes + write(out.parent / "layer files", donors, choice, skin.half, made))
+
+
+def _larger(skin, count):
+    """Per source: how many times longer its skin is in the export than on the rig. What a join reshaped does not count."""
+    use = (skin.seam == 0).all(1)
+    area = lambda place: np.bincount(skin.source[use], np.linalg.norm(np.cross(place[use, 1] - place[use, 0], place[use, 2] - place[use, 0]), axis=1), count)
+    shown, on_rig = area(skin.shown), area(skin.place)
+    return np.sqrt(np.divide(shown, on_rig, out=np.ones(count), where=on_rig > 0))
 
 
 def _same_order(skin):

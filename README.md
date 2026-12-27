@@ -38,9 +38,10 @@ the original edge, so the surface is unchanged. The rings where two dinosaurs we
 - UV islands are only moved and evenly resized. Mirrored halves stay on each other, and UVs outside the main square come back into it.
 - The game allows 16 scale layers. `report.txt` says which ones stayed, which now look like another, and which were dropped; `layers.json` has the
   same with the settings each had on its own dinosaur. Mouths always keep a mouth layer; teeth and claws keep bone or nail.
-- `layer files/` (rig version only): the body's `.dinosaurmateriallayers` and the 16 layer `.fgm` files, rewritten so that every layer has the scale size
-  and depth it had on its own dinosaur. Also the body's own `.fgm` if it had room for fewer layers, and in `skins/` the body's skins, changed so that they
-  leave the other dinosaurs' layers their own colours. The report says which files the body's archive doesn't have yet.
+- `layer files/`: the body's `.dinosaurmateriallayers` and the 16 layer `.fgm` files, rewritten so that every layer has the scale size and depth it had on
+  its own dinosaur. They fit the size of the model they come with, so don't swap them between the two kinds of export. Also the body's own `.fgm` if it had
+  room for fewer layers, and in `skins/` the body's skins, changed so that they leave the other dinosaurs' layers their own colours. The report says which
+  files the body's archive doesn't have yet.
 - Pattern maps are levels on a colour strip, so each part is brought to the level that means "plain" on the body.
 - Feathers and quills stay a piece of their own, with their own material: the game draws them with another shader. Their pictures are in
   `textures/not skin`. The colour belongs on the first UV map and the cards, which cut out the single feathers, on the second (`UV1`). The `.blend` shows

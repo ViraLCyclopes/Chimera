@@ -15,6 +15,7 @@ from core.combine import CombineError, Skin, combine, plain_level
 from exports import blends, chimera, contents, dump, make, picture, skin
 from helpers import FIXTURE
 from test_atlas import read
+from test_layerfiles import values
 
 pytestmark = pytest.mark.blender
 SKIN = "ankylodocus"
@@ -168,7 +169,8 @@ def test_hand_edits_are_kept(made, dumps):
 
 def test_a_missing_texture_is_named(tmp_path):
     source = {"label": "Rex", "model_id": "a/rex", "folder": "textures/Rex", "skin": "rex", "painted": "textures/painted/Rex.png", "radius": 1, "size": 1}
-    one = Skin(np.array([[[0, 0], [1, 0], [0, 1.0]]]), np.array([[[0, 0, 0], [1, 0, 0], [0, 1, 0.0]]]), np.zeros((1, 3)), np.zeros(1, int))
+    place = np.array([[[0, 0, 0], [1, 0, 0], [0, 1, 0.0]]])
+    one = Skin(np.array([[[0, 0], [1, 0], [0, 1.0]]]), place, np.zeros((1, 3)), np.zeros(1, int), place, 0.5)
     (tmp_path / "textures/Rex").mkdir(parents=True)
     with pytest.raises(CombineError, match="rex.pbasediffusetexture.png"):
         combine(tmp_path, {"sources": [source]}, one, tmp_path / "new")
@@ -180,15 +182,15 @@ def test_a_missing_texture_is_named(tmp_path):
 
 def test_what_is_in_the_folder(made):
     names = {n: {f.name for f in made[n][1].iterdir()} for n in ("preview", "rig")}
-    both = {"textures", "layers.json", "report.txt", "chimera.json", "uv_map.png", "compare_colour.png"}
-    names["rig"].remove("layer files")
+    both = {"textures", "layer files", "layers.json", "report.txt", "chimera.json", "uv_map.png", "compare_colour.png"}
     assert names["preview"] == both | {"New hybrid combined.blend", "New hybrid combined.fbx"}
     assert names["rig"] == both | {"New hybrid rig combined.blend"}
 
 
-def test_the_games_own_reader_takes_the_layer_files(made, tmp_path):
+@pytest.mark.parametrize("version", ["preview", "rig"])
+def test_the_games_own_reader_takes_the_layer_files(made, tmp_path, version):
     """Packed into an archive of their own, without textures, and taken out again with cobra-tools."""
-    files, out = made["rig"][1] / "layer files", tmp_path / "out"
+    files, out = made[version][1] / "layer files", tmp_path / "out"
     flat = tmp_path / "flat"
     flat.mkdir()
     for f in files.rglob("*.*"):
@@ -230,15 +232,32 @@ def test_the_rig_version_exports_with_cobra_tools(made, dumps, tmp_path):
         assert surface(back["positions"][back["triangles"]]) == pytest.approx(surface(shown["co"]), rel=1e-3)
 
 
-def test_the_layer_files_match_the_masks(made):
-    out = made["rig"][1]
+@pytest.mark.parametrize("version", ["preview", "rig"])
+def test_the_layer_files_match_the_masks(made, version):
+    out = made[version][1]
     list_ = json.loads((out / "layers.json").read_text(encoding="utf-8"))
     rows = list(ET.parse(next((out / "layer files").glob("*.dinosaurmateriallayers"))).getroot().iter("layer"))
     assert len(rows) == 16
     for slot, row in zip(list_["slots"], rows):
         assert row.get("increment_channel") == "1"
         assert (row.findtext("texture_fgm_name") or "").lower() == (slot["swatch"] if slot else "")
-    assert "rig version" in (made["preview"][1] / "report.txt").read_text(encoding="utf-8")
+
+
+def test_a_part_has_as_many_scales_in_both_versions(made, dumps):
+    """The parts are not equally large in them, and the game measures what is put on from the sides against the whole model."""
+    slots = [s for s in json.loads((made["rig"][1] / "layers.json").read_text(encoding="utf-8"))["slots"] if s]
+    tiles, across = {"preview": [], "rig": []}, {"preview": [], "rig": []}
+    for version in tiles:
+        shown, label, _ = skin(dumps[version, "before"])
+        whole = np.ptp(shown["co"].reshape(-1, 3), axis=0).max() / 2
+        for slot in slots:
+            settings = values(next((made[version][1] / "layer files").glob(f"*_layer_{slot['slot']:02d}.fgm")))
+            part = shown["co"][(label == slot["from"]) & (shown["seam"] == 0).all((1, 2))]
+            length = np.sqrt(np.linalg.norm(np.cross(part[:, 1] - part[:, 0], part[:, 2] - part[:, 0]), axis=1).sum())
+            tiles[version].append(settings["pUVTile"][0])
+            across[version].append(settings["pUVTile"][0] * (length / whole if settings["pUVEnableProjection"][0] else 1))
+    np.testing.assert_allclose(across["preview"], across["rig"], rtol=2e-3)
+    assert not np.allclose(tiles["preview"], tiles["rig"], rtol=0.02)               # else this proves nothing
 
 
 def test_what_it_refuses(made, tmp_path):

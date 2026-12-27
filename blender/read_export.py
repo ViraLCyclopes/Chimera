@@ -23,7 +23,7 @@ for ob in export.skinned():
     seam = export.values(me.attributes["seam"].data, "value", 1)[:, 0] if "seam" in me.attributes else np.zeros(len(co))
     uv = export.values(export.uv_map(me).uv, "vector", 2) * [1, -1] + [0, 1]
     mine = source >= 0
-    found.append({"uv": uv[loops][mine], "place": there[corners[loops]][mine], "seam": seam[corners[loops]][mine], "source": source[mine]})
+    found.append({"uv": uv[loops][mine], "place": there[corners[loops]][mine], "shown": co[corners[loops]][mine], "seam": seam[corners[loops]][mine], "source": source[mine]})
     for i, m in enumerate(me.materials):
         if (count := int((slots == i).sum())) and not (m and m.get("chimera_source") in job["labels"]):
             name = m.name if m else "(no material)"

@@ -84,7 +84,7 @@ def combine(export, out=None):
         with np.load(work / "skin.npz") as f:
             if "source" not in f or not len(f["source"]):
                 raise manifest.ManifestError(f"No mesh in {blend} has one of the export's skin materials any more.")
-            skin, other = Skin(f["uv"], f["place"], f["seam"], f["source"], float(f["half"]) if about["kind"] == "rig" else None), json.loads(str(f["other"]))
+            skin, other = Skin(f["uv"], f["place"], f["seam"], f["source"], f["shown"], float(f["half"])), json.loads(str(f["other"]))
         with _new_folder((Path(out) if out else export.parent) / f"{export.name} combined") as folder:
             done = combine_skin(export, about, skin, folder / "textures")
             np.savez(work / "uv.npz", uv=done.uv)
