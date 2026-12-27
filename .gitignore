@@ -1,0 +1,8 @@
+out/
+work/
+bin/
+obj/
+__pycache__/
+.pytest_cache/
+.superpowers/
+release/

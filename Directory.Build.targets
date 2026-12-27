@@ -1,0 +1,6 @@
+<Project>
+  <ItemGroup>
+    <!-- the WPF kit takes this one out again -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1012 @@
+[
+  {
+    "Body": "content0/dinosaurs/land/yutyrannus/male/yutyrannus_male",
+    "Donors": {
+      "Neck": "content0/dinosaurs/land/tyrannosaurusrexscarred/tyrannosaurusrexscarred",
+      "Arms": "content0/dinosaurs/land/oviraptor/female/oviraptor_female",
+      "Tail": "content0/dinosaurs/land/metriacanthosaurus/male/metriacanthosaurus_male"
+    },
+    "Sliders": {
+      "Tail": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 19695,
+      "Triangles": 22920,
+      "Joints": 172,
+      "Low": [
+        -0.686,
+        -3.38,
+        -0
+      ],
+      "High": [
+        0.686,
+        4.484,
+        3.296
+      ],
+      "Spread": 2.7111,
+      "SeamPoints": [
+        113,
+        162,
+        94,
+        73,
+        73
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/amargasaurus/female/amargasaurus_female",
+    "Donors": {
+      "Head": "content0/dinosaurs/land/utahraptor/male/utahraptor_male",
+      "Legs": "content0/dinosaurs/land/proceratosaurus/female/proceratosaurus_female"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        1.16,
+        1.58
+      ],
+      "Legs": [
+        1,
+        1.66,
+        0.84
+      ]
+    },
+    "Shape": {
+      "Points": 19893,
+      "Triangles": 24782,
+      "Joints": 157,
+      "Low": [
+        -0.665,
+        -3.095,
+        -0.009
+      ],
+      "High": [
+        0.664,
+        7.032,
+        3.26
+      ],
+      "Spread": 2.6727,
+      "SeamPoints": [
+        92
+      ],
+      "Refused": [
+        "Legs"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/air/caiuajara/male/caiuajara_male",
+    "Donors": {
+      "Arms": "content0/dinosaurs/air/geosternbergia/female/geosternbergia_female",
+      "Legs": "content0/dinosaurs/air/cearadactylus/female/cearadactylus_female"
+    },
+    "Sliders": {
+      "Arms": [
+        1,
+        1.73,
+        1
+      ],
+      "Legs": [
+        1,
+        1.75,
+        1.02
+      ],
+      "Tail": [
+        1.16,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 13528,
+      "Triangles": 16864,
+      "Joints": 124,
+      "Low": [
+        -3.152,
+        -0.6,
+        -0.174
+      ],
+      "High": [
+        3.151,
+        1.357,
+        0.666
+      ],
+      "Spread": 0.8257,
+      "SeamPoints": [
+        87,
+        92,
+        129,
+        136
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/water/tylosaurus/female/tylosaurus_female",
+    "Donors": {
+      "Head": "content0/dinosaurs/water/tylosaurus/male/tylosaurus_male",
+      "Tail": "content0/dinosaurs/water/attenborosaurus/female/attenborosaurus_female"
+    },
+    "Sliders": {
+      "Tail": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 14263,
+      "Triangles": 17848,
+      "Joints": 52,
+      "Low": [
+        -2.162,
+        -5.345,
+        -0.02
+      ],
+      "High": [
+        2.161,
+        4.946,
+        2.656
+      ],
+      "Spread": 4.1367,
+      "SeamPoints": [
+        74,
+        82
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/allosaurusjw/female/allosaurusjw",
+    "Donors": {
+      "Neck": "content0/dinosaurs/land/dreadnoughtusjw/male/dreadnoughtusjw_male",
+      "Arms": "content0/dinosaurs/land/giganotosaurusjw/female/giganotosaurusjw_female",
+      "Tail": "content0/dinosaurs/land/proceratosaurus/male/proceratosaurus_male"
+    },
+    "Sliders": {
+      "Arms": [
+        1,
+        1.13,
+        0.88
+      ],
+      "Tail": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 17752,
+      "Triangles": 21354,
+      "Joints": 154,
+      "Low": [
+        -1.221,
+        -6.23,
+        -0.004
+      ],
+      "High": [
+        1.221,
+        10.123,
+        5.093
+      ],
+      "Spread": 5.1108,
+      "SeamPoints": [
+        137,
+        155,
+        119,
+        56,
+        56
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/nigersaurus/female/nigersaurus_female",
+    "Donors": {
+      "Head": "content0/dinosaurs/land/ornithomimus/male/ornithomimus_male",
+      "Neck": "content0/dinosaurs/land/parasaurolophusjw/parasaurolophusjw",
+      "Legs": "content0/dinosaurs/land/brachiosaurus93/brachiosaurus93",
+      "Tail": "content0/dinosaurs/land/cryolophosaurus/male/cryolophosaurus_male"
+    },
+    "Sliders": {
+      "Neck": [
+        1,
+        1,
+        1
+      ],
+      "Arms": [
+        1,
+        1,
+        1
+      ],
+      "Legs": [
+        0.62,
+        1.1,
+        1.58
+      ],
+      "Tail": [
+        0.91,
+        1.68,
+        1.76
+      ]
+    },
+    "Shape": {
+      "Points": 13354,
+      "Triangles": 17038,
+      "Joints": 129,
+      "Low": [
+        -0.989,
+        -4.638,
+        -0.027
+      ],
+      "High": [
+        0.99,
+        14.043,
+        3.538
+      ],
+      "Spread": 3.1581,
+      "SeamPoints": [
+        110,
+        112,
+        88,
+        119,
+        120
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/air/pteranodon_jw/female/pteranodonjw_female",
+    "Donors": {
+      "Arms": "content0/dinosaurs/air/pteranodon_jw/female/pteranodonjw_female"
+    },
+    "Sliders": {
+      "Arms": [
+        0.86,
+        1.21,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 11049,
+      "Triangles": 13498,
+      "Joints": 132,
+      "Low": [
+        -4.23,
+        -2.039,
+        -0.293
+      ],
+      "High": [
+        4.229,
+        1.442,
+        0.529
+      ],
+      "Spread": 1.3286,
+      "SeamPoints": [
+        57,
+        57
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/water/plesiosaurus/female/plesiosaurus_female",
+    "Donors": {
+      "Neck": "content0/dinosaurs/water/attenborosaurus/female/attenborosaurus_female",
+      "Legs": "content0/dinosaurs/water/tylosaurusjwe/male/tylosaurusjwe_male"
+    },
+    "Sliders": {},
+    "Shape": {
+      "Points": 12611,
+      "Triangles": 15966,
+      "Joints": 56,
+      "Low": [
+        -0.905,
+        -1.999,
+        -0.441
+      ],
+      "High": [
+        0.905,
+        1.728,
+        0.379
+      ],
+      "Spread": 1.3793,
+      "SeamPoints": [
+        103,
+        104,
+        81,
+        81
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/yutyrannus/male/yutyrannus_male",
+    "Donors": {
+      "Neck": "content0/dinosaurs/land/iguanodon/iguanodon",
+      "Arms": "content0/dinosaurs/land/lystrosaurus/male/lystrosaurus_male"
+    },
+    "Sliders": {
+      "Neck": [
+        1,
+        1.53,
+        1.75
+      ]
+    },
+    "Shape": {
+      "Points": 23933,
+      "Triangles": 27336,
+      "Joints": 172,
+      "Low": [
+        -0.686,
+        -3.611,
+        -0
+      ],
+      "High": [
+        0.686,
+        5.286,
+        3.393
+      ],
+      "Spread": 3.1701,
+      "SeamPoints": [
+        91,
+        115
+      ],
+      "Refused": [
+        "Arms"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/carnotauruscc/carnotauruscc",
+    "Donors": {
+      "Neck": "content0/dinosaurs/land/gallimimus/female/gallimimus_female",
+      "Arms": "content0/dinosaurs/land/deinocheirus/male/deinocheirus_male"
+    },
+    "Sliders": {
+      "Arms": [
+        0.76,
+        1.77,
+        0.73
+      ],
+      "Tail": [
+        1.44,
+        1.49,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 20657,
+      "Triangles": 25254,
+      "Joints": 164,
+      "Low": [
+        -0.99,
+        -3.766,
+        -0.001
+      ],
+      "High": [
+        0.99,
+        13.107,
+        5.901
+      ],
+      "Spread": 4.2952,
+      "SeamPoints": [
+        116,
+        122,
+        65,
+        67
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/air/caiuajara/male/caiuajara_male",
+    "Donors": {
+      "Head": "content0/dinosaurs/air/geosternbergia/male/geosternbergia_male",
+      "Neck": "content0/dinosaurs/air/cearadactylus/male/cearadactylus_male",
+      "Arms": "content0/dinosaurs/air/quetzalcoatlus/female/quetzalcoatlus_female"
+    },
+    "Sliders": {
+      "Head": [
+        1.13,
+        1.21,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 12657,
+      "Triangles": 15582,
+      "Joints": 134,
+      "Low": [
+        -1.17,
+        -1.253,
+        -0.191
+      ],
+      "High": [
+        1.17,
+        1.047,
+        0.543
+      ],
+      "Spread": 0.6035,
+      "SeamPoints": [
+        85,
+        94,
+        130,
+        128
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/water/plesiosaurus/female/plesiosaurus_female",
+    "Donors": {
+      "Neck": "content0/dinosaurs/water/attenborosaurus/male/attenborosaurus_male",
+      "Tail": "content0/dinosaurs/water/tylosaurusjwe/female/tylosaurusjwe_female"
+    },
+    "Sliders": {
+      "Tail": [
+        1.67,
+        1,
+        1.41
+      ]
+    },
+    "Shape": {
+      "Points": 13291,
+      "Triangles": 16908,
+      "Joints": 57,
+      "Low": [
+        -0.905,
+        -1.999,
+        -0.893
+      ],
+      "High": [
+        0.905,
+        4.401,
+        1.076
+      ],
+      "Spread": 1.5093,
+      "SeamPoints": [
+        103,
+        104,
+        85
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/indominusrex/indominusrex",
+    "Donors": {
+      "Arms": "content0/dinosaurs/land/carnotaurus/male/carnotaurus_male",
+      "Legs": "content0/dinosaurs/land/velociraptor/male/velociraptor_male"
+    },
+    "Sliders": {
+      "Arms": [
+        1,
+        1,
+        0.88
+      ],
+      "Legs": [
+        1,
+        1.57,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 20576,
+      "Triangles": 23621,
+      "Joints": 168,
+      "Low": [
+        -2.154,
+        -6.256,
+        -0.007
+      ],
+      "High": [
+        2.157,
+        9.281,
+        9.344
+      ],
+      "Spread": 7.5517,
+      "SeamPoints": [
+        95,
+        94,
+        60,
+        61
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/apatosaurus/female/apatosaurus_female",
+    "Donors": {
+      "Neck": "content0/dinosaurs/land/chasmosaurus/female/chasmosaurus_female",
+      "Arms": "content0/dinosaurs/land/dimetrodon/female/dimetrodon_female",
+      "Legs": "content0/dinosaurs/land/carnotaurusjwe/carnotaurusjwe",
+      "Tail": "content0/dinosaurs/land/pyroraptor/male/pyroraptor_male"
+    },
+    "Sliders": {
+      "Neck": [
+        1.03,
+        1,
+        1.03
+      ],
+      "Legs": [
+        0.95,
+        0.98,
+        0.94
+      ]
+    },
+    "Shape": {
+      "Points": 19597,
+      "Triangles": 22996,
+      "Joints": 172,
+      "Low": [
+        -3.29,
+        -6.167,
+        -0.044
+      ],
+      "High": [
+        3.289,
+        20.525,
+        5.034
+      ],
+      "Spread": 5.7623,
+      "SeamPoints": [
+        120,
+        98,
+        120,
+        106,
+        106
+      ],
+      "Refused": [
+        "Legs"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/air/caiuajara/male/caiuajara_male",
+    "Donors": {
+      "Neck": "content0/dinosaurs/air/pteranodon/pteranodon",
+      "Arms": "content0/dinosaurs/air/dimorphodon/male/dimorphodon_male"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        0.68,
+        1
+      ],
+      "Neck": [
+        1.58,
+        1,
+        1.22
+      ]
+    },
+    "Shape": {
+      "Points": 13253,
+      "Triangles": 16638,
+      "Joints": 122,
+      "Low": [
+        -1.538,
+        -0.717,
+        -0.185
+      ],
+      "High": [
+        1.538,
+        1.047,
+        0.552
+      ],
+      "Spread": 0.654,
+      "SeamPoints": [
+        90,
+        110,
+        116,
+        117
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/water/attenborosaurus/male/attenborosaurus_male",
+    "Donors": {
+      "Head": "content0/dinosaurs/water/liopleurodon/female/liopleurodon_female",
+      "Arms": "content0/dinosaurs/water/liopleurodon/male/liopleurodon_male"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        1,
+        1.39
+      ],
+      "Arms": [
+        1,
+        0.92,
+        0.74
+      ]
+    },
+    "Shape": {
+      "Points": 15502,
+      "Triangles": 19522,
+      "Joints": 62,
+      "Low": [
+        -1.195,
+        -4.234,
+        -0.36
+      ],
+      "High": [
+        1.194,
+        2.015,
+        1.163
+      ],
+      "Spread": 3.0336,
+      "SeamPoints": [
+        137,
+        77,
+        78
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/dracorex/male/dracorex_male",
+    "Donors": {
+      "Head": "content0/dinosaurs/land/gallimimus/male/gallimimus_male",
+      "Neck": "content0/dinosaurs/land/ornithomimus/male/ornithomimus_male",
+      "Legs": "content0/dinosaurs/land/stegosaurus97/stegosaurus97",
+      "Tail": "content0/dinosaurs/land/archaeornithomimus/female/archaeornithomimus_female"
+    },
+    "Sliders": {
+      "Legs": [
+        0.66,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 10937,
+      "Triangles": 13242,
+      "Joints": 168,
+      "Low": [
+        -0.245,
+        -1.424,
+        -0
+      ],
+      "High": [
+        0.245,
+        2.009,
+        1.408
+      ],
+      "Spread": 1.2389,
+      "SeamPoints": [
+        69,
+        96,
+        53
+      ],
+      "Refused": [
+        "Legs"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/brachiosaurus93/brachiosaurus93",
+    "Donors": {
+      "Head": "content0/dinosaurs/land/edmontosaurus/female/edmontosaurus_female",
+      "Arms": "content0/dinosaurs/land/brachiosaurus/female/brachiosaurus_female",
+      "Legs": "content0/dinosaurs/land/brachiosaurus93/brachiosaurus93",
+      "Tail": "content0/dinosaurs/land/carnotaurusjw/carnotaurusjw"
+    },
+    "Sliders": {
+      "Head": [
+        0.78,
+        1.54,
+        1
+      ],
+      "Neck": [
+        1.75,
+        1.41,
+        1
+      ],
+      "Arms": [
+        0.84,
+        1,
+        1
+      ],
+      "Legs": [
+        1,
+        1.47,
+        0.82
+      ],
+      "Tail": [
+        1.77,
+        1,
+        1.12
+      ]
+    },
+    "Shape": {
+      "Points": 17546,
+      "Triangles": 22034,
+      "Joints": 153,
+      "Low": [
+        -1.857,
+        -15.581,
+        -0.039
+      ],
+      "High": [
+        1.857,
+        23.336,
+        28.227
+      ],
+      "Spread": 15.0735,
+      "SeamPoints": [
+        104,
+        108,
+        67,
+        67,
+        62,
+        62
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/air/dimorphodon/female/dimorphodon_female",
+    "Donors": {
+      "Head": "content0/dinosaurs/air/cearadactylus/male/cearadactylus_male",
+      "Neck": "content0/dinosaurs/air/pteranodon/pteranodon",
+      "Legs": "content0/dinosaurs/air/quetzalcoatlus/female/quetzalcoatlus_female",
+      "Tail": "content0/dinosaurs/air/caiuajara/female/caiuajara_female"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        1.04,
+        1
+      ],
+      "Neck": [
+        1.3,
+        1.49,
+        1
+      ],
+      "Tail": [
+        1.22,
+        1.71,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 13458,
+      "Triangles": 16050,
+      "Joints": 121,
+      "Low": [
+        -1.742,
+        -1.483,
+        -0.5
+      ],
+      "High": [
+        1.742,
+        0.67,
+        0.242
+      ],
+      "Spread": 0.7807,
+      "SeamPoints": [
+        94,
+        86,
+        82,
+        137,
+        131
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/water/liopleurodon/male/liopleurodon_male",
+    "Donors": {
+      "Legs": "content0/dinosaurs/water/megalodon/female/megalodon_female",
+      "Tail": "content0/dinosaurs/water/dunkleosteus/female/dunkleosteus_female"
+    },
+    "Sliders": {
+      "Legs": [
+        1,
+        1,
+        1
+      ],
+      "Tail": [
+        1,
+        1,
+        0.94
+      ]
+    },
+    "Shape": {
+      "Points": 20611,
+      "Triangles": 26054,
+      "Joints": 63,
+      "Low": [
+        -1.313,
+        -3.43,
+        0.005
+      ],
+      "High": [
+        1.312,
+        3.103,
+        2.126
+      ],
+      "Spread": 2.3783,
+      "SeamPoints": [
+        144,
+        65,
+        64
+      ],
+      "Refused": []
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/dryosaurus/female/dryosaurus_female",
+    "Donors": {
+      "Head": "content0/dinosaurs/land/camarasaurus/female/camarasaurus_female",
+      "Neck": "content0/dinosaurs/land/gallimimus/female/gallimimus_female",
+      "Arms": "content0/dinosaurs/land/lokiceratops/female/lokiceratops_female"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 15472,
+      "Triangles": 19418,
+      "Joints": 137,
+      "Low": [
+        -0.367,
+        -1.599,
+        -0.003
+      ],
+      "High": [
+        0.366,
+        3.315,
+        2.265
+      ],
+      "Spread": 1.6565,
+      "SeamPoints": [
+        92,
+        111
+      ],
+      "Refused": [
+        "Arms"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/land/dilophosaurus/male/dilophosaurus_male",
+    "Donors": {
+      "Head": "content0/dinosaurs/land/dreadnoughtus/dreadnoughtus",
+      "Legs": "content0/dinosaurs/land/brachiosaurus93/brachiosaurus93"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        1.02,
+        1
+      ],
+      "Arms": [
+        1.67,
+        1.24,
+        0.86
+      ],
+      "Legs": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 12704,
+      "Triangles": 15598,
+      "Joints": 177,
+      "Low": [
+        -0.378,
+        -1.031,
+        -0
+      ],
+      "High": [
+        0.378,
+        1.991,
+        1.53
+      ],
+      "Spread": 1.1371,
+      "SeamPoints": [
+        100
+      ],
+      "Refused": [
+        "Legs"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/air/geosternbergia/male/geosternbergia_male",
+    "Donors": {
+      "Neck": "content0/dinosaurs/air/tropeognathus/female/tropeognathus_female",
+      "Tail": "content0/dinosaurs/air/tropeognathus/male/tropeognathus_male"
+    },
+    "Sliders": {
+      "Legs": [
+        1,
+        1,
+        0.8
+      ],
+      "Tail": [
+        1.42,
+        0.82,
+        1
+      ]
+    },
+    "Shape": {
+      "Points": 12536,
+      "Triangles": 15626,
+      "Joints": 128,
+      "Low": [
+        -3.502,
+        -1.488,
+        -0.38
+      ],
+      "High": [
+        3.502,
+        1.363,
+        0.628
+      ],
+      "Spread": 1.0477,
+      "SeamPoints": [
+        96,
+        108
+      ],
+      "Refused": [
+        "Tail"
+      ]
+    }
+  },
+  {
+    "Body": "content0/dinosaurs/water/tylosaurusjwe/male/tylosaurusjwe_male",
+    "Donors": {
+      "Head": "content0/dinosaurs/water/kronosaurus/male/kronosaurus_male",
+      "Arms": "content0/dinosaurs/water/plesiosaurus/male/plesiosaurus_male"
+    },
+    "Sliders": {
+      "Head": [
+        1,
+        1,
+        1
+      ],
+      "Arms": [
+        1,
+        1.78,
+        1.56
+      ]
+    },
+    "Shape": {
+      "Points": 17952,
+      "Triangles": 22846,
+      "Joints": 56,
+      "Low": [
+        -3.867,
+        -5.597,
+        -0.554
+      ],
+      "High": [
+        3.867,
+        8.691,
+        2.891
+      ],
+      "Spread": 4.408,
+      "SeamPoints": [
+        127,
+        89,
+        90
+      ],
+      "Refused": []
+    }
+  }
+]

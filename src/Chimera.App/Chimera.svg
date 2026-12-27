@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- One egg out of two. Chimera.ico is made from this. -->
+  <defs>
+    <clipPath id="upper"><path d="M0 0H256V128L236 131L194 103L160 137L128 103L98 137L62 103L20 131L0 128Z" /></clipPath>
+    <clipPath id="lower"><path d="M0 256H256V146L236 149L194 121L160 155L128 121L98 155L62 121L20 149L0 146Z" /></clipPath>
+  </defs>
+  <path clip-path="url(#upper)" fill="#EADFC8" d="M128 8C184 8 226 98 226 156C226 212 184 248 128 248C72 248 30 212 30 156C30 98 72 8 128 8Z" />
+  <path clip-path="url(#lower)" fill="#E9854A" d="M128 8C184 8 226 98 226 156C226 212 184 248 128 248C72 248 30 212 30 156C30 98 72 8 128 8Z" />
+</svg>

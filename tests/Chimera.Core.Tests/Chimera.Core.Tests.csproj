@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <None Include="..\fixtures\new_hybrid.hybrid.json" CopyToOutputDirectory="PreserveNewest" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <ProjectReference Include="..\..\src\Chimera.Core\Chimera.Core.csproj" />
+    <ProjectReference Include="..\..\src\Chimera.App\Chimera.App.csproj" />
+  </ItemGroup>
+</Project>

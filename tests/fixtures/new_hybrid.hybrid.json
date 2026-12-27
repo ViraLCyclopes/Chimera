@@ -1,0 +1,55 @@
+{
+  "formatVersion": 1,
+  "id": "8b77f812-a901-4846-8ac0-72f7ed3285ab",
+  "name": "New hybrid",
+  "description": "",
+  "parents": [],
+  "values": {},
+  "traitSnapshot": [],
+  "created": "2026-12-26T11:04:44.9806746-06:00",
+  "modified": "2026-12-26T11:15:37.7098541-06:00",
+  "looks": {
+    "parts": {
+      "head": {
+        "modelId": "content0/dinosaurs/land/albertosaurus/female/albertosaurus_female",
+        "name": "Albertosaurus"
+      },
+      "neck": {
+        "modelId": "content0/dinosaurs/land/diplodocus/female/diplodocus_female",
+        "name": "Diplodocus"
+      },
+      "arms": {
+        "modelId": "content0/dinosaurs/land/brachiosaurus/female/brachiosaurus_female",
+        "name": "Brachiosaurus"
+      },
+      "legs": {
+        "modelId": "content0/dinosaurs/land/dreadnoughtus/dreadnoughtus",
+        "name": "Dreadnoughtus"
+      },
+      "tail": {
+        "modelId": "content0/dinosaurs/land/dimetrodon/female/dimetrodon_female",
+        "name": "Dimetrodon"
+      }
+    },
+    "version": 3,
+    "body": {
+      "modelId": "content0/dinosaurs/land/ankylodocus/ankylodocus",
+      "name": "Ankylodocus"
+    },
+    "female": {
+      "base": "#7A6657",
+      "pattern": "#7A6657",
+      "accent": "#B4998B"
+    },
+    "male": {
+      "base": "#7A6657",
+      "pattern": "#7A6657",
+      "accent": "#B4998B"
+    },
+    "colours": {
+      "base": "#7A6657",
+      "pattern": "#7A6657",
+      "accent": "#B4998B"
+    }
+  }
+}

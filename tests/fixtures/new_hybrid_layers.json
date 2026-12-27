@@ -1,0 +1,1562 @@
+[
+[
+{
+"number": 1,
+"swatch": "swatch_sauro_brachio_smallskin",
+"channel": 0,
+"projected": true,
+"tile": 0.49615,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.003
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.2559903
+},
+{
+"number": 2,
+"swatch": "swatch_bone",
+"channel": 1,
+"projected": true,
+"tile": 1.25151,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0
+},
+{
+"number": 3,
+"swatch": "swatch_orni_edmon_skinscalyleather_wheat_01",
+"channel": 2,
+"projected": false,
+"tile": 1.5927,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0029245
+},
+{
+"number": 4,
+"swatch": "swatch_orni_cory_leatherscales",
+"channel": 3,
+"projected": true,
+"tile": 1.67334,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.015
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0223791
+},
+{
+"number": 5,
+"swatch": "swatch_raptor_scales_02",
+"channel": 4,
+"projected": false,
+"tile": 1.95946,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0
+},
+{
+"number": 6,
+"swatch": "swatch_thero_spino_roundvaried",
+"channel": 5,
+"projected": false,
+"tile": 1.61085,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0092792
+},
+{
+"number": 7,
+"swatch": "swatch_anky_ankylo_largescales",
+"channel": 6,
+"projected": true,
+"tile": 0.90162,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0075306
+},
+{
+"number": 8,
+"swatch": "swatch_raptor_scales_01",
+"channel": 7,
+"projected": false,
+"tile": 2.6242,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.005
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0014502
+},
+{
+"number": 9,
+"swatch": "swatch_thero_raptor_dotdetail",
+"channel": 8,
+"projected": false,
+"tile": 2.22978,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0001582
+},
+{
+"number": 10,
+"swatch": "swatch_orni_para_stripedskinback_01",
+"channel": 9,
+"projected": false,
+"tile": 1.02478,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.05
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0023276
+},
+{
+"number": 11,
+"swatch": "swatch_thero_indominusrex_scalesflatlong",
+"channel": 10,
+"projected": false,
+"tile": 0.67816,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0057342
+},
+{
+"number": 12,
+"swatch": "swatch_anky_ankylo_largescales_01",
+"channel": 11,
+"projected": false,
+"tile": 0.48816,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0
+},
+{
+"number": 13,
+"swatch": "swatch_orni_para_stripedskinback_01",
+"channel": 12,
+"projected": true,
+"tile": 0.81807,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.05
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.005429
+},
+{
+"number": 14,
+"swatch": "swatch_thyreo_stego_plate",
+"channel": 13,
+"projected": true,
+"tile": 1.25151,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0123991
+},
+{
+"number": 15,
+"swatch": "swatch_thyreo_stego_plate",
+"channel": 14,
+"projected": true,
+"tile": 0.80478,
+"per_uv": 12.3096,
+"bump": 0.7,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0082133
+},
+{
+"number": 16,
+"swatch": "swatch_mouth_flesh",
+"channel": 15,
+"projected": false,
+"tile": 0.69681,
+"per_uv": 12.3096,
+"bump": 0.6164,
+"params": {
+"pHeightScale": [
+0.005
+],
+"pRemapLutIndex": [
+0.0
+]
+},
+"share": 0.0
+}
+],
+[
+{
+"number": 1,
+"swatch": "swatch_sauro_brachio_smallskin",
+"channel": 0,
+"projected": true,
+"tile": 0.46325,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.005
+],
+"pRemapLutIndex": [
+4.0
+]
+},
+"share": 0.0642168
+},
+{
+"number": 2,
+"swatch": "swatch_sauro_brachio_largeskin",
+"channel": 1,
+"projected": true,
+"tile": 1.48239,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.006
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 2.55e-05
+},
+{
+"number": 3,
+"swatch": "swatch_sauro_apato_neckskin",
+"channel": 2,
+"projected": true,
+"tile": 1.32065,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.008
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0686746
+},
+{
+"number": 4,
+"swatch": "swatch_sauro_brachio_smallskin",
+"channel": 3,
+"projected": true,
+"tile": 0.98826,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.008
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 9.05e-05
+},
+{
+"number": 7,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 4,
+"projected": true,
+"tile": 2.15957,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.0055
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0059118
+},
+{
+"number": 8,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 5,
+"projected": true,
+"tile": 1.37681,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.006
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 9,
+"swatch": "swatch_thero_galli_scales",
+"channel": 6,
+"projected": true,
+"tile": 1.48239,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0059893
+},
+{
+"number": 10,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 7,
+"projected": false,
+"tile": 1.82879,
+"per_uv": 12.3096,
+"bump": 1.351,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0048521
+},
+{
+"number": 12,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 8,
+"projected": true,
+"tile": 0.56439,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 13,
+"swatch": "swatch_mouth_flesh",
+"channel": 9,
+"projected": true,
+"tile": 0.36249,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.04
+],
+"pRemapLutIndex": [
+5.0
+]
+},
+"share": 0.0
+},
+{
+"number": 14,
+"swatch": "swatch_thero_galli_scales",
+"channel": 10,
+"projected": true,
+"tile": 0.59296,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.003
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 2.63e-05
+},
+{
+"number": 15,
+"swatch": "swatch_bone",
+"channel": 11,
+"projected": false,
+"tile": 0.46815,
+"per_uv": 12.3096,
+"bump": 1.351,
+"params": {
+"pHeightScale": [
+0.001
+],
+"pRemapLutIndex": [
+4.0
+]
+},
+"share": 0.0090378
+}
+],
+[
+{
+"number": 1,
+"swatch": "swatch_thero_galli_wrinklesgary",
+"channel": 0,
+"projected": true,
+"tile": 0.46889,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.001
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0060832
+},
+{
+"number": 2,
+"swatch": "swatch_bone",
+"channel": 1,
+"projected": false,
+"tile": 0.22907,
+"per_uv": 6.8721,
+"bump": 0.9552,
+"params": {
+"pHeightScale": [
+0.0005
+],
+"pRemapLutIndex": [
+8.0
+]
+},
+"share": 0.0058771
+},
+{
+"number": 3,
+"swatch": "swatch_thyreo_stego_plate",
+"channel": 2,
+"projected": false,
+"tile": 0.12547,
+"per_uv": 6.8721,
+"bump": 0.9552,
+"params": {
+"pHeightScale": [
+0.002
+],
+"pRemapLutIndex": [
+5.0
+]
+},
+"share": 0.0
+},
+{
+"number": 4,
+"swatch": "swatch_orni_para_spottedskinside_01",
+"channel": 3,
+"projected": true,
+"tile": 0.14271,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0034467
+},
+{
+"number": 5,
+"swatch": "swatch_orni_para_spottedskinside_01",
+"channel": 4,
+"projected": true,
+"tile": 0.1895,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0029111
+},
+{
+"number": 6,
+"swatch": "swatch_thero_galli_scales",
+"channel": 5,
+"projected": true,
+"tile": 0.36469,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.002
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0044075
+},
+{
+"number": 7,
+"swatch": "swatch_thero_galli_scales",
+"channel": 6,
+"projected": true,
+"tile": 0.50652,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.002
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0052028
+},
+{
+"number": 8,
+"swatch": "swatch_thero_galli_scales",
+"channel": 7,
+"projected": true,
+"tile": 0.66174,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.002
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0011658
+},
+{
+"number": 9,
+"swatch": "swatch_thero_galli_scales",
+"channel": 8,
+"projected": true,
+"tile": 0.77778,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.003
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0057787
+},
+{
+"number": 10,
+"swatch": "swatch_orni_para_spottedskinside_01",
+"channel": 9,
+"projected": true,
+"tile": 0.14271,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0072228
+},
+{
+"number": 11,
+"swatch": "swatch_thero_trex_lumpyskin",
+"channel": 10,
+"projected": true,
+"tile": 0.32822,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 9.73e-05
+},
+{
+"number": 12,
+"swatch": "swatch_mouth_flesh",
+"channel": 11,
+"projected": true,
+"tile": 0.21882,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0183799
+},
+{
+"number": 13,
+"swatch": "swatch_thero_raptor_skin",
+"channel": 12,
+"projected": true,
+"tile": 0.36469,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.11
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0003315
+},
+{
+"number": 14,
+"swatch": "swatch_orni_para_stripedskinback_01",
+"channel": 13,
+"projected": false,
+"tile": 0.27489,
+"per_uv": 6.8721,
+"bump": 0.9552,
+"params": {
+"pHeightScale": [
+0.15
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0
+},
+{
+"number": 15,
+"swatch": "swatch_thero_raptor_skin",
+"channel": 14,
+"projected": true,
+"tile": 0.33499,
+"per_uv": 6.8721,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.06
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 9.79e-05
+},
+{
+"number": 16,
+"swatch": "swatch_orni_para_stripedskinback_01",
+"channel": 15,
+"projected": false,
+"tile": 0.24057,
+"per_uv": 6.8721,
+"bump": 0.9552,
+"params": {
+"pHeightScale": [
+0.1
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 6.3e-06
+}
+],
+[
+{
+"number": 1,
+"swatch": "swatch_thero_galli_wrinklesgary",
+"channel": 0,
+"projected": false,
+"tile": 0.721,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.0002
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0623881
+},
+{
+"number": 2,
+"swatch": "swatch_raptor_scale_large_square_master",
+"channel": 1,
+"projected": true,
+"tile": 0.8159,
+"per_uv": 12.3096,
+"bump": 1.39,
+"params": {
+"pHeightScale": [
+0.0125
+],
+"pRemapLutIndex": [
+5.0
+]
+},
+"share": 0.011073
+},
+{
+"number": 3,
+"swatch": "swatch_raptor_scale_large_square_master",
+"channel": 2,
+"projected": true,
+"tile": 0.54393,
+"per_uv": 12.3096,
+"bump": 1.39,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+5.0
+]
+},
+"share": 0.0167151
+},
+{
+"number": 4,
+"swatch": "swatch_raptor_scale_large_square_master",
+"channel": 3,
+"projected": false,
+"tile": 0.57657,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.015
+],
+"pRemapLutIndex": [
+5.0
+]
+},
+"share": 0.0082803
+},
+{
+"number": 5,
+"swatch": "swatch_raptor_scale_large_square_master",
+"channel": 4,
+"projected": false,
+"tile": 0.721,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.0125
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.034718
+},
+{
+"number": 6,
+"swatch": "swatch_raptor_scale_large_square_master",
+"channel": 5,
+"projected": false,
+"tile": 0.25635,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.0125
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0322609
+},
+{
+"number": 7,
+"swatch": "swatch_thero_trex_backfolds",
+"channel": 6,
+"projected": false,
+"tile": 0.721,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 9e-07
+},
+{
+"number": 8,
+"swatch": "swatch_thero_trex_backfolds",
+"channel": 7,
+"projected": true,
+"tile": 0.56093,
+"per_uv": 12.3096,
+"bump": 1.39,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0014098
+},
+{
+"number": 13,
+"swatch": "swatch_bone",
+"channel": 11,
+"projected": false,
+"tile": 1.27236,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.0005
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0
+},
+{
+"number": 14,
+"swatch": "swatch_nail",
+"channel": 12,
+"projected": false,
+"tile": 1.27774,
+"per_uv": 12.3096,
+"bump": 1.0814,
+"params": {
+"pHeightScale": [
+0.0015
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 15,
+"swatch": "swatch_mouth_flesh",
+"channel": 13,
+"projected": true,
+"tile": 0.32518,
+"per_uv": 12.3096,
+"bump": 1.39,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 16,
+"swatch": "swatch_thero_raptor_skin",
+"channel": 14,
+"projected": true,
+"tile": 0.31425,
+"per_uv": 12.3096,
+"bump": 1.39,
+"params": {
+"pHeightScale": [
+0.07
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+}
+],
+[
+{
+"number": 1,
+"swatch": "swatch_sauro_brachio_smallskin",
+"channel": 0,
+"projected": true,
+"tile": 0.9624,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.007
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0621495
+},
+{
+"number": 2,
+"swatch": "swatch_sauro_apato_neckskin",
+"channel": 1,
+"projected": false,
+"tile": 3.61232,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0072172
+},
+{
+"number": 3,
+"swatch": "swatch_orni_cory_leatherscales",
+"channel": 2,
+"projected": false,
+"tile": 2.43119,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 4,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 3,
+"projected": true,
+"tile": 2.44752,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+4.0
+]
+},
+"share": 0.0
+},
+{
+"number": 5,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 4,
+"projected": true,
+"tile": 2.25682,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0306784
+},
+{
+"number": 6,
+"swatch": "swatch_cera_tri_elephantskinsoft",
+"channel": 5,
+"projected": false,
+"tile": 3.00782,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 7,
+"swatch": "swatch_cera_tri_elephantskin",
+"channel": 6,
+"projected": false,
+"tile": 0.68482,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.0
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0
+},
+{
+"number": 8,
+"swatch": "swatch_thero_galli_scales",
+"channel": 7,
+"projected": false,
+"tile": 7.29358,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 9,
+"swatch": "swatch_thero_galli_scales",
+"channel": 8,
+"projected": false,
+"tile": 3.64679,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.012
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 3.66e-05
+},
+{
+"number": 10,
+"swatch": "swatch_orni_para_stripedskinback_01",
+"channel": 9,
+"projected": false,
+"tile": 0.61858,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.05
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 11,
+"swatch": "swatch_nail",
+"channel": 10,
+"projected": false,
+"tile": 0.9117,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0015461
+},
+{
+"number": 12,
+"swatch": "swatch_orni_para_stripedskinback_01",
+"channel": 11,
+"projected": false,
+"tile": 1.3089,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.03
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0049622
+},
+{
+"number": 13,
+"swatch": "swatch_bone",
+"channel": 12,
+"projected": false,
+"tile": 2.67238,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.0005
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0
+},
+{
+"number": 14,
+"swatch": "swatch_thero_galli_scales",
+"channel": 13,
+"projected": false,
+"tile": 2.43119,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 15,
+"swatch": "swatch_mouth_flesh",
+"channel": 14,
+"projected": false,
+"tile": 0.98932,
+"per_uv": 12.3096,
+"bump": 0.6189,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0
+},
+{
+"number": 16,
+"swatch": "swatch_thero_raptor_skin",
+"channel": 15,
+"projected": true,
+"tile": 0.43036,
+"per_uv": 12.3096,
+"bump": 1.0,
+"params": {
+"pHeightScale": [
+0.011
+],
+"pRemapLutIndex": [
+6.0
+]
+},
+"share": 0.0
+}
+],
+[
+{
+"number": 1,
+"swatch": "swatch_sauro_brachio_smallskin",
+"channel": 0,
+"projected": true,
+"tile": 1.06093,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.015
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0730454
+},
+{
+"number": 2,
+"swatch": "swatch_thyreo_stego_roughskin",
+"channel": 1,
+"projected": true,
+"tile": 1.59044,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+-1.0
+]
+},
+"share": 0.0
+},
+{
+"number": 3,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 2,
+"projected": false,
+"tile": 2.07892,
+"per_uv": 12.3096,
+"bump": 0.2555,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.001312
+},
+{
+"number": 4,
+"swatch": "swatch_sauro_brachio_largeskin",
+"channel": 3,
+"projected": true,
+"tile": 2.63585,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.012
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.013479
+},
+{
+"number": 7,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 4,
+"projected": false,
+"tile": 2.52719,
+"per_uv": 12.3096,
+"bump": 0.2555,
+"params": {
+"pHeightScale": [
+0.02
+],
+"pRemapLutIndex": [
+4.0
+]
+},
+"share": 0.000409
+},
+{
+"number": 8,
+"swatch": "swatch_nail",
+"channel": 5,
+"projected": true,
+"tile": 0.72189,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.003
+],
+"pRemapLutIndex": [
+1.0
+]
+},
+"share": 0.0020891
+},
+{
+"number": 9,
+"swatch": "swatch_sauro_brachio_hardskin",
+"channel": 6,
+"projected": true,
+"tile": 0.43043,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0
+},
+{
+"number": 10,
+"swatch": "swatch_mouth_flesh",
+"channel": 7,
+"projected": false,
+"tile": 1.28757,
+"per_uv": 12.3096,
+"bump": 0.2555,
+"params": {
+"pHeightScale": [
+0.07
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0
+},
+{
+"number": 11,
+"swatch": "swatch_mouth_flesh",
+"channel": 8,
+"projected": false,
+"tile": 0.78975,
+"per_uv": 12.3096,
+"bump": 0.2555,
+"params": {
+"pHeightScale": [
+0.15
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0
+},
+{
+"number": 12,
+"swatch": "swatch_bone",
+"channel": 9,
+"projected": true,
+"tile": 0.93172,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.01
+],
+"pRemapLutIndex": [
+2.0
+]
+},
+"share": 0.0
+},
+{
+"number": 13,
+"swatch": "swatch_thyreo_stego_roughskin",
+"channel": 10,
+"projected": true,
+"tile": 0.64919,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.007
+],
+"pRemapLutIndex": [
+5.0
+]
+},
+"share": 0.0
+},
+{
+"number": 14,
+"swatch": "swatch_thero_trex_lumpyskin",
+"channel": 11,
+"projected": true,
+"tile": 0.56143,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.12
+],
+"pRemapLutIndex": [
+4.0
+]
+},
+"share": 0.0112341
+},
+{
+"number": 15,
+"swatch": "swatch_sauro_brachio_neckskin",
+"channel": 12,
+"projected": true,
+"tile": 1.2913,
+"per_uv": 12.3096,
+"bump": 0.5,
+"params": {
+"pHeightScale": [
+0.04
+],
+"pRemapLutIndex": [
+4.0
+]
+},
+"share": 0.0002551
+},
+{
+"number": 16,
+"swatch": "swatch_thero_raptor_skin",
+"channel": 13,
+"projected": false,
+"tile": 0.98581,
+"per_uv": 12.3096,
+"bump": 0.2555,
+"params": {
+"pHeightScale": [
+0.32
+],
+"pRemapLutIndex": [
+3.0
+]
+},
+"share": 0.0067685
+}
+]
+]

@@ -1,0 +1,63 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="Ground" Color="#131416" />
+  <SolidColorBrush x:Key="Panel" Color="#1B1D20" />
+  <SolidColorBrush x:Key="Line" Color="#2C2F34" />
+  <SolidColorBrush x:Key="Quiet" Color="#9AA0A8" />
+  <SolidColorBrush x:Key="Warning" Color="#F2B36B" />
+  <BooleanToVisibilityConverter x:Key="Visible" />
+
+  <Style x:Key="Floating" TargetType="Border">
+    <Setter Property="Background" Value="#24272B" />
+    <Setter Property="BorderBrush" Value="#3A3E45" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="CornerRadius" Value="8" />
+    <Setter Property="Padding" Value="12" />
+    <Setter Property="Margin" Value="0,4,0,4" />
+  </Style>
+  <Style x:Key="Heading" TargetType="TextBlock">
+    <Setter Property="FontSize" Value="14" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="Margin" Value="0,0,0,8" />
+  </Style>
+  <Style x:Key="Hint" TargetType="TextBlock">
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Foreground" Value="{StaticResource Quiet}" />
+    <Setter Property="TextWrapping" Value="Wrap" />
+  </Style>
+  <Style x:Key="Row" TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+    <Setter Property="Padding" Value="8,2" />
+    <Setter Property="MinHeight" Value="32" />
+    <Setter Property="Margin" Value="0" />
+  </Style>
+  <!-- Says what a text box is for while it is empty. Its DataContext is the box. -->
+  <Style x:Key="InBox" TargetType="TextBlock">
+    <Setter Property="Foreground" Value="{StaticResource Quiet}" />
+    <Setter Property="IsHitTestVisible" Value="False" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="Margin" Value="12,0,0,0" />
+    <Setter Property="Visibility" Value="Collapsed" />
+    <Style.Triggers>
+      <DataTrigger Binding="{Binding Text.Length}" Value="0"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="Dimmed" TargetType="StackPanel">
+    <Style.Triggers>
+      <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45" /></Trigger>
+    </Style.Triggers>
+  </Style>
+  <Style x:Key="Status" TargetType="TextBlock" BasedOn="{StaticResource Hint}">
+    <Setter Property="TextAlignment" Value="Center" />
+    <Setter Property="Margin" Value="0,0,0,8" />
+    <Style.Triggers>
+      <Trigger Property="Text" Value=""><Setter Property="Visibility" Value="Collapsed" /></Trigger>
+    </Style.Triggers>
+  </Style>
+  <!-- Gone when there is nothing to say -->
+  <Style x:Key="Message" TargetType="TextBlock" BasedOn="{StaticResource Hint}">
+    <Setter Property="Foreground" Value="{StaticResource Warning}" />
+    <Style.Triggers>
+      <Trigger Property="Text" Value=""><Setter Property="Visibility" Value="Collapsed" /></Trigger>
+    </Style.Triggers>
+  </Style>
+</ResourceDictionary>

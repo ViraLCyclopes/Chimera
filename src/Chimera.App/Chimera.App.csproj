@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Chimera</AssemblyName>
+    <ApplicationIcon>Chimera.ico</ApplicationIcon>
+    <!-- WPF0001: the built-in dark theme is still called experimental -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- All of it, not only WPF: the 3D view needs Windows Forms, and stays black without a word if the finished program comes without -->
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+    <Resource Include="Chimera.ico" />
+    <EmbeddedResource Include="Mesh.hlsl" LogicalName="Mesh.hlsl" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="HelixToolkit.SharpDX.Core.Wpf" Version="2.27.3" />
+    <ProjectReference Include="..\Chimera.Core\Chimera.Core.csproj" />
+  </ItemGroup>
+</Project>
