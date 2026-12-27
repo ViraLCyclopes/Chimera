@@ -24,12 +24,15 @@ public partial class SliderRow : UserControl
     /// <summary>Takes what was typed as far as the slider goes. What is no number changes nothing.</summary>
     public void Finish()
     {
-        if (Typed is { } value) Value = (int)Math.Clamp(value, PartChoice.Least, PartChoice.Most);
+        if (Typed is { } value) Change((int)Math.Clamp(value, PartChoice.Least, PartChoice.Most));
         Show();
     }
 
     double? Typed => double.TryParse(Box.Text.Replace('%', ' ').Replace(',', '.'), NumberStyles.AllowDecimalPoint | NumberStyles.AllowLeadingWhite | NumberStyles.AllowTrailingWhite,
         CultureInfo.InvariantCulture, out var value) ? Math.Round(value) : null;
+
+    /// <summary>Not by setting Value: the box gets its first text before the window connects this row to its part, and a value that was set goes before the connection.</summary>
+    void Change(int value) => SetCurrentValue(ValueProperty, value);
 
     void Show()
     {
@@ -41,7 +44,7 @@ public partial class SliderRow : UserControl
     {
         if (Typed is not { } value || value < PartChoice.Least || value > PartChoice.Most) return;
         isTyping = true;
-        Value = (int)value;
+        Change((int)value);
         isTyping = false;
     }
 
@@ -69,5 +72,5 @@ public partial class SliderRow : UserControl
     }
 
     void OnLeave(object sender, KeyboardFocusChangedEventArgs e) => Finish();
-    void OnReset(object sender, MouseButtonEventArgs e) => Value = 100;
+    void OnReset(object sender, MouseButtonEventArgs e) => Change(100);
 }

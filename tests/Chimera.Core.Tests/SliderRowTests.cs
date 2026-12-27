@@ -1,7 +1,9 @@
 using System.Windows.Controls;
+using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Interop;
 using Chimera.App;
+using Chimera.Core.Parts;
 
 namespace Chimera.Core.Tests;
 
@@ -58,6 +60,29 @@ public sealed class SliderRowTests
         box.Text = "170";
         box.RaiseEvent(new KeyEventArgs(Keyboard.PrimaryDevice, window, 0, key) { RoutedEvent = Keyboard.KeyDownEvent });
         Assert.Equal((expected, $"{expected} %", box.Text.Length), (row.Value, box.Text, box.SelectionLength));
+        return Task.CompletedTask;
+    });
+
+    [Fact]
+    public Task Sliding_and_typing_reach_the_part() => WindowThread.Run(() =>
+    {
+        var changes = 0;
+        var part = new PartEditor(BodyPart.Head, () => changes++) { Size = 130 };
+        changes = 0;
+        var (row, box) = Row(100);
+        row.SetBinding(SliderRow.ValueProperty, new Binding(nameof(PartEditor.Size)) { Source = part });
+        var slider = ((Grid)row.Content).Children.OfType<Slider>().Single();
+        Assert.Equal((130, 130.0, "130 %"), (row.Value, slider.Value, box.Text));
+
+        slider.Value = 150.4;                       // as the mouse does it
+        Assert.Equal((150, "150 %", 1), (part.Size, box.Text, changes));
+        box.Text = "80";
+        Assert.Equal((80, 80.0, 2), (part.Size, slider.Value, changes));
+        row.Finish();
+        part.Size = 60;                             // another hybrid is opened
+        Assert.Equal((60, 60.0, "60 %"), (row.Value, slider.Value, box.Text));
+        slider.Value = 170;
+        Assert.Equal((170, "170 %"), (part.Size, box.Text));
         return Task.CompletedTask;
     });
 

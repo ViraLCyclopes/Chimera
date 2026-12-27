@@ -20,7 +20,7 @@ OUT_OF_SIGHT, KEEP_ORDER_AND_FOCUS, WITH_3D = -6000, 0x14, 2
 
 def of(command, size=(1360, 860), settle=8, env=None):
     """Start it where nobody sees it, wait until it has settled, take the picture and close it."""
-    return series(command, (settle,), size, env)[0]
+    return series(command, (settle, 0.3), size, env)[-1]        # the first one is sometimes black where the 3D view is
 
 
 def series(command, seconds, size=(1360, 860), env=None):
